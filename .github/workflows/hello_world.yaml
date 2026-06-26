@@ -1,0 +1,26 @@
+#THis is telling the name of the Github Acitons Workflows
+name: "1st pipeline"
+
+#Using on for Triggering the event push in the CI
+on:
+  push:
+    branches: 
+      - main
+#Creating first job in the market
+jobs:
+#name of hte job and creating jobs in the factory
+  print_hello_world:
+  # Creating a runs-on which tells wher the jobs will ruiing on like its run on ubuntu
+    runs-on: ubuntu-latest
+  # Creating a steps which tell what this job does 
+    steps:
+      - name: "this is the first command of the cicd pipeline"
+        run: echo "Hello world.first command "
+
+      - name: "in this step print the date"
+        run : date
+      
+
+      
+    
+
